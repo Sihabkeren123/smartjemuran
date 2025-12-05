@@ -1,0 +1,64 @@
+name: smartjemuran
+description: Smart Jemuran IoT Flutter Application - Sistem Otomatis Jemuran Pintar
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.19.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^19.5.0
+
+  # 🆕 ADD FLUTTER LOCALIZATIONS
+  flutter_localizations:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^4.1.1
+  firebase_database: ^12.0.2
+  firebase_auth: ^6.1.0
+
+  # State Management
+  provider: ^6.1.1
+
+  # UI & Animation
+  cupertino_icons: ^1.0.2
+  fl_chart: ^1.1.1
+  animations: ^2.0.8
+
+  # Storage & Preferences
+  shared_preferences: ^2.2.2
+
+  # Utilities
+  intl: ^0.20.2
+  http: ^1.1.2
+
+  # Additional utilities
+  path_provider: ^2.1.1
+  file_picker: ^10.3.3
+  csv: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/fonts/
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700

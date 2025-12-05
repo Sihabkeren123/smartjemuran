@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "20222866467",
+    "firebase_url": "https://smartjemuran-8a04a-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smartjemuran-8a04a",
+    "storage_bucket": "smartjemuran-8a04a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20222866467:android:68078e961afd6c46266d96",
+        "android_client_info": {
+          "package_name": "com.smartjemuran.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAh3nyfxduUprXp7B0yVNO8YbX1yzzt9DI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
